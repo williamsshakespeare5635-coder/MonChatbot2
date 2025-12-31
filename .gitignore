@@ -1,15 +1,9 @@
-# Python
-__pycache__/
-*.pyc
-*.pyo
-*.pyd
-
-# Environment
+# Ignorer l'environnement virtuel
 venv/
+
+# Ignorer le fichier des variables d'environnement
 .env
 
-# VSCode
-.vscode/
-
-# MacOS
-.DS_Store
+# Ignorer les fichiers Python compilés
+__pycache__/
+*.pyc
