@@ -1,0 +1,3 @@
+Bonjour, je m'appelle Chatbot.
+Je peux répondre à des questions simples.
+Ceci est un test pour OpenAI embeddings.
